@@ -19,7 +19,7 @@ Key workflows tested:
 📂 Deliverables
 All documentation and artifacts are included:
 1.	Software Requirements Specification: [SRS](01_SRS_Document.pdf)
-2.	Test Plan:contentReference[oaicite:8]{index=8}
+2.	[Test Plan](02_Test_Plan.pdf)
 3.	Test Cases:contentReference[oaicite:9]{index=9}
 4.	Bug Report:contentReference[oaicite:10]{index=10}
 5.	Requirement Traceability Matrix (RTM):contentReference[oaicite:11]{index=11}
