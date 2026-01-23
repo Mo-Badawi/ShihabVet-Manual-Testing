@@ -18,7 +18,7 @@ Key workflows tested:
 
 📂 Deliverables
 All documentation and artifacts are included:
-1.	Software Requirements Specification SRS:[SRS](01_SRS_Document.pdf)
+1.	Software Requirements Specification: [SRS](01_SRS_Document.pdf)
 2.	Test Plan:contentReference[oaicite:8]{index=8}
 3.	Test Cases:contentReference[oaicite:9]{index=9}
 4.	Bug Report:contentReference[oaicite:10]{index=10}
