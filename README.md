@@ -14,21 +14,21 @@ Key workflows tested:
 ·	Shopping Cart Operations
 ·	Shipping Address Validation
 ·	Account Settings & Profile Management
-·	Admin Panel – Order Search & Filters:contentReference[oaicite:6]{index=6}
+·	Admin Panel – Order Search & Filters
 
 📂 Deliverables
 All documentation and artifacts are included:
-1.	[Software Requirements Specification:SRS](01_SRS_Document.pdf)
+1.	[Software Requirements Specification SRS](01_SRS_Document.pdf)
 2.	[Test Plan](02_Test_Plan.pdf)
-3.	Test Cases:contentReference[oaicite:9]{index=9}
-4.	Bug Report:contentReference[oaicite:10]{index=10}
-5.	Requirement Traceability Matrix (RTM):contentReference[oaicite:11]{index=11}
-6.	Test Summary Report:contentReference[oaicite:12]{index=12}
+3.	[Test Cases](03_Test_Cases.pdf)
+4.	[Bug Report](04_Bug_Report.pdf)
+5.	[Requirement Traceability Matrix RTM](05_RTM.pdf)
+6.	[Test Summary Report](06_Test_Summary_Report.pdf)
 
 🖥️ Test Environment
 ·	Device: Asus ExpertBook 14"
 ·	OS: Windows 11 Pro
-·	Processor: Intel i5 12th Gen
+·	Processor: Intel i5U1235 12th Gen
 ·	RAM: 24GB
 ·	Browsers: Chrome, Firefox
 ·	Mobile: Android Emulator (Pixel 7, Android 14)
