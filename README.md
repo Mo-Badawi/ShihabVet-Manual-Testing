@@ -28,7 +28,7 @@ All documentation and artifacts are included:
 🖥️ Test Environment
 ·	Device: Asus ExpertBook 14"
 ·	OS: Windows 11 Pro
-·	Processor: Intel i5U1235 12th Gen
+·	Processor: Intel i5-1235U 12th Gen
 ·	RAM: 24GB
 ·	Browsers: Chrome, Firefox
 ·	Mobile: Android Emulator (Pixel 7, Android 14)
